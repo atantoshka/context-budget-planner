@@ -1,0 +1,16 @@
+{
+  "name": "context-budget-planner",
+  "version": "0.1.0",
+  "description": "Split a fixed context window across prompt sections with weighted token budgets.",
+  "type": "module",
+  "author": "atantoshka",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "plan": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/planner.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
