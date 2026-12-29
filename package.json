@@ -8,7 +8,7 @@
   "private": true,
   "scripts": {
     "plan": "node --experimental-strip-types src/cli.ts",
-    "test": "node --experimental-strip-types --test tests/planner.test.ts"
+    "test": "node --experimental-strip-types --test tests/planner.test.ts tests/rounding.test.ts"
   },
   "engines": {
     "node": ">=22.6"
