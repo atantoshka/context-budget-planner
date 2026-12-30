@@ -46,6 +46,7 @@ usable 7680 of 8192 tokens (reserve 512)
   rejected with the offending line number.
 - Unknown keys inside a section are rejected rather than ignored.
 - Minimums above the usable window exit with code 1 and report the shortfall.
+- Exit codes: 0 planned, 1 bad input, 2 bad flags.
 
 ## Caveats and tests
 
